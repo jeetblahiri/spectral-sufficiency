@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.npy
+*.npz
+*.parquet
+*.edf
+*.jsonl
+artifacts/
+.DS_Store
+*.aux
+*.log
+*.out
+*.synctex.gz
+.venv/
+venv/

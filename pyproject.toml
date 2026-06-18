@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "eegfm"
+version = "0.0.1"
+description = "EEG-FM: a state-conditional, source-aware EEG foundation model"
+requires-python = ">=3.10"
+# NOTE: the gpu1x venv (/data/venv) already provides these. Listed for
+# reproducibility; we run via PYTHONPATH rather than installing into the shared venv.
+dependencies = [
+    "numpy>=1.24",
+    "scipy>=1.10",
+    "mne>=1.5",
+    "pyEDFlib>=0.1.30",
+    "pandas>=2.0",
+    "pyarrow>=12",
+    "torch>=2.1",
+]
+
+[tool.setuptools.packages.find]
+include = ["eegfm*"]
+
+[tool.eegfm]
+# Canonical run target. Override with env EEGFM_DATA_ROOT.
+data_root = "/data"
